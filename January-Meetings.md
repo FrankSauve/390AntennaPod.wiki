@@ -82,7 +82,7 @@ All classes:
   * Acceptance Criteria
   * Unit Tests
 
-Additional Notes:
+* **Additional Notes**:
 
 Page 1 | Page 2
 :-------------------------:|:-------------------------:

@@ -1,1 +1,3 @@
-Welcome to the 390AntennaPod wiki!
+Welcome to Team Omega's AntennaPod wiki!
+
+You'll find out Meeting Minutes and any other pertinent information.

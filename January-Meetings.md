@@ -84,4 +84,6 @@ All classes:
 
 Additional Notes:
 
-<img src="https://user-images.githubusercontent.com/13441191/35346151-6f46c388-00ff-11e8-98e2-113569dad2e5.jpg" width="150"> <img src="https://user-images.githubusercontent.com/13441191/35346177-81b894a6-00ff-11e8-97e7-dbe0d1c36657.jpg" width="150">
+Page 1 | Page 2
+:-------------------------:|:-------------------------:
+![page1](https://user-images.githubusercontent.com/13441191/35347864-5c28cf8a-0104-11e8-9f02-d4d95a6487aa.jpg) | ![page2](https://user-images.githubusercontent.com/13441191/35347878-6c8e67ea-0104-11e8-93f8-b83828b43ffb.jpg)

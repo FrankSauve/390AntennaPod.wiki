@@ -1,4 +1,7 @@
 # January Meetings
+  * [Meeting 1](#meeting-1)
+  * [Meeting 2](#meeting-2)
+
 ## Meeting 1
 | Meeting Date | 17/01/2018|
 |------------------|-----------------------|

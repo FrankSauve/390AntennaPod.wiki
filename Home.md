@@ -1,3 +1,3 @@
 Welcome to Team Omega's AntennaPod wiki!
 
-You'll find our Meeting Minutes and any other pertinent information.
+[Meeting Minutes](https://github.com/FrankSauve/390AntennaPod/wiki/Meetings)

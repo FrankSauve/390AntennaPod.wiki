@@ -1,1 +1,1 @@
-[Planning Poker and burndown chart](https://github.com/FrankSauve/390AntennaPod/wiki/Planning-Poker-and-Burndown-chart)
+[Planning Poker and burndown chart](https://github.com/FrankSauve/390AntennaPod/wiki/Planning-Poker-and-Turndown-chart---Sprint-1)

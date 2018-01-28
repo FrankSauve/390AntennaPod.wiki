@@ -9,7 +9,7 @@
      * This will contain your Iteration and release documents that we will grade
      * Put your project proposal, etc in here
 
-4. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/milestones)
+4. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul)
 
 ### GitHub milestones will be your Iterations
 

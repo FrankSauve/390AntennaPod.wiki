@@ -1,4 +1,4 @@
-## Create a GitHub account (students get free private repos)
+### Create a GitHub account (students get free private repos)
 
 1. - [ ] Ensure that your registered email address with GitHub is used for commits (otherwise your work will not be recorded)
 
@@ -11,7 +11,7 @@
 
 4. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/milestones)
 
-## GitHub milestones will be your Iterations
+### GitHub milestones will be your Iterations
 
 1. - [ ] Name them “Iteration 1, Iteration 2, Iteration 3 (Release 1)”
      * We plan 3 Iterations in advance, 
@@ -19,11 +19,11 @@
 
 2. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/milestones)
 
-## GitHub labels will be the names of your features
+### GitHub labels will be the names of your features
 
 * [Example](https://github.com/marouen-lamiri/Second-Soul/labels)
 
-## GitHub issues will be your stories
+### GitHub issues will be your stories
 
 1. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/issues/87)
 2. - [ ] **important**: When you open a story
@@ -41,7 +41,7 @@
      * Get TA signoff
      * **The prof and TA won’t even look at a story until it has all of the above**
 
-## When you make a commit
+### When you make a commit
 1. - [ ] Important: When you make a commit make sure you use the right username and email registered on github otherwise it won’t show up in the project metrics
 2. - [ ] Write a commit log that describes what you did
 3. - [ ] Link it to a story (issue) by using #
@@ -50,8 +50,9 @@
 4. - [ ] If you worked with other people you may want to use @username to mention that the other person contributed
 5. - [ ] Example
 
-## When you finish an iteration or release
+### When you finish an iteration or release
 1. - [ ] use git tag Iteration1
 2. - [ ] We need to be able to go back to this version 
 
-## You may also want to use branches to separate out unrelated feature development. As well as pull requests for review
+
+### You may also want to use branches to separate out unrelated feature development. As well as pull requests for review

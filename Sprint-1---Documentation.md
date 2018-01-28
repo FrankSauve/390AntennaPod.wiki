@@ -1,1 +1,1 @@
-/Users/RaphaelleG/Downloads/Planning.Poker.-.Sprint.1.pdf
+[Planning Poker and burndown chart](https://github.com/FrankSauve/390AntennaPod/wiki/Planning-Poker-and-Burndown-chart)

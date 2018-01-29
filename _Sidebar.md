@@ -2,3 +2,5 @@
 * [Meetings](https://github.com/FrankSauve/390AntennaPod/wiki/Meetings)
   * [January](https://github.com/FrankSauve/390AntennaPod/wiki/January-Meetings)
   * [February](https://github.com/FrankSauve/390AntennaPod/wiki/February-Meetings)
+* [Sprint 1 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-1---Documentation)
+* [How to use Github](https://github.com/FrankSauve/390AntennaPod/wiki/How-to-use-Github-for-SOEN390-project)

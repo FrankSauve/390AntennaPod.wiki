@@ -26,7 +26,7 @@
 
 [Example](https://github.com/marouen-lamiri/Second-Soul/issues/87)
 
-2. - [ ] **important**: When you open a story
+2. **important**: When you open a story
      * Give a short name for each story
      * Write the full story: As user X, I want to do Y, so I can accomplish Z
      * Write the number of story points
@@ -40,6 +40,8 @@
      * Write the demo steps
      * Get TA signoff
      * **The prof and TA won’t even look at a story until it has all of the above**
+
+FOR TEAM OMEGA: EXAMPLE OF AN ISSUE [Mark as played ](https://github.com/FrankSauve/390AntennaPod/issues/24)
 
 ### When you make a commit
 1. - [ ] Important: When you make a commit make sure you use the right username and email registered on github otherwise it won’t show up in the project metrics

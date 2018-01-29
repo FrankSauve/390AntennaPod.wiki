@@ -1,6 +1,6 @@
 ### Create a GitHub account (students get free private repos)
 
-1. - [ ] Ensure that your registered email address with GitHub is used for commits (otherwise your work will not be recorded)
+1. - [x] Ensure that your registered email address with GitHub is used for commits (otherwise your work will not be recorded)
 
 2. - [ ] Fork a GitHub repo for your project
      * Name it using CamelCase
@@ -8,20 +8,18 @@
 3. - [ ] Create a root level “CourseAdmin” folder
      * This will contain your Iteration and release documents that we will grade
      * Put your project proposal, etc in here
-
-4. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul)
+[Example](https://github.com/marouen-lamiri/Second-Soul)
 
 ### GitHub milestones will be your Iterations
 
-1. - [ ] Name them “Iteration 1, Iteration 2, Iteration 3 (Release 1)”
+1. - [x] Name them “Iteration 1, Iteration 2, Iteration 3 (Release 1)”
      * We plan 3 Iterations in advance, 
      * For Iterations you will meet with the TA at a time convenient to you both
-
-2. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/milestones)
+[Example](https://github.com/marouen-lamiri/Second-Soul/milestones)
 
 ### GitHub labels will be the names of your features
 
-* [Example](https://github.com/marouen-lamiri/Second-Soul/labels)
+[Example](https://github.com/marouen-lamiri/Second-Soul/labels)
 
 ### GitHub issues will be your stories
 
@@ -48,7 +46,7 @@
      * For example, Working on #87 ...
      * You can get sophisticated, closing issues from commits “fix #87”
 4. - [ ] If you worked with other people you may want to use @username to mention that the other person contributed
-5. - [ ] Example
+[Example](https://github.com/marouen-lamiri/Second-Soul/commit/10a1f8e124390f50f2c6ce1e2978396f2f2c5772)
 
 ### When you finish an iteration or release
 1. - [ ] use git tag Iteration1

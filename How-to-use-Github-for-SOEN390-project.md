@@ -8,6 +8,7 @@
 3. - [ ] Create a root level “CourseAdmin” folder
      * This will contain your Iteration and release documents that we will grade
      * Put your project proposal, etc in here
+
 [Example](https://github.com/marouen-lamiri/Second-Soul)
 
 ### GitHub milestones will be your Iterations
@@ -23,7 +24,8 @@
 
 ### GitHub issues will be your stories
 
-1. - [ ] [Example](https://github.com/marouen-lamiri/Second-Soul/issues/87)
+[Example](https://github.com/marouen-lamiri/Second-Soul/issues/87)
+
 2. - [ ] **important**: When you open a story
      * Give a short name for each story
      * Write the full story: As user X, I want to do Y, so I can accomplish Z
@@ -46,6 +48,7 @@
      * For example, Working on #87 ...
      * You can get sophisticated, closing issues from commits “fix #87”
 4. - [ ] If you worked with other people you may want to use @username to mention that the other person contributed
+
 [Example](https://github.com/marouen-lamiri/Second-Soul/commit/10a1f8e124390f50f2c6ce1e2978396f2f2c5772)
 
 ### When you finish an iteration or release

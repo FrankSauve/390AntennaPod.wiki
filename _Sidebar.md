@@ -2,4 +2,3 @@
 * [Meetings](https://github.com/FrankSauve/390AntennaPod/wiki/Meetings)
   * [January](https://github.com/FrankSauve/390AntennaPod/wiki/January-Meetings)
   * [February](https://github.com/FrankSauve/390AntennaPod/wiki/February-Meetings)
-* [Grading](https://github.com/FrankSauve/390AntennaPod/wiki/Teacher's-Guidelines)

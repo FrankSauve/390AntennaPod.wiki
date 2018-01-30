@@ -98,7 +98,7 @@ Page 1 | Page 2
 | Note-Taker | L |
 
 390:
-* Decide hot to split the features
+* Decide how to split the features
   * Trending tab team of 3 (F,K,L)
   * Mark as played team of 3 (C,R,S)
 * Make Stories for iteration 2

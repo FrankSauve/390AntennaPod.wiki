@@ -1,6 +1,7 @@
 # Table of Contents
   * [Meeting 1](#meeting-1)
   * [Meeting 2](#meeting-2)
+  * [Meeting 3](#meeting-3)
 
 ## Meeting 1
 | Meeting Date | 17/01/2018|
@@ -87,3 +88,25 @@ All classes:
 Page 1 | Page 2
 :-------------------------:|:-------------------------:
 ![page1](https://user-images.githubusercontent.com/13441191/35347864-5c28cf8a-0104-11e8-9f02-d4d95a6487aa.jpg) | ![page2](https://user-images.githubusercontent.com/13441191/35347878-6c8e67ea-0104-11e8-93f8-b83828b43ffb.jpg)
+
+## Meeting 3
+| Meeting Date | 29/01/2018|
+|------------------|-----------------------|
+| Meeting Duration | 16:14 - 17:12 |
+| Meeting Room | H916-19 |
+| Attendance | All |
+| Note-Taker | L |
+
+390:
+* Decide hot to split the features
+  * Trending tab team of 3 (F,K,L)
+  * Mark as played team of 3 (C,R,S)
+* Make Stories for iteration 2
+* Discuss possible features to implement
+  * Allow users to make folders for podcasts. Ex: “Comedy” folder, “Non-fiction” folder, etc.
+  * Add in the number of listens for a podcast
+  * Reorganize settings tab (too cluttered right now)
+  * Display ratings for podcasts
+  * Advanced search for iTunes (By category, language, etc)
+  * Related podcasts (Like netflix: “You may also like…” after clicking on a podcast episode)
+  * Child version (Explicit content filtered)

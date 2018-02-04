@@ -2,6 +2,7 @@
   * [Meeting 1](#meeting-1)
   * [Meeting 2](#meeting-2)
   * [Meeting 3](#meeting-3)
+  * [Meeting 4](#meeting-4)
 
 ## Meeting 1
 | Meeting Date | 17/01/2018|
@@ -110,3 +111,18 @@ Page 1 | Page 2
   * Advanced search for iTunes (By category, language, etc)
   * Related podcasts (Like netflix: “You may also like…” after clicking on a podcast episode)
   * Child version (Explicit content filtered)
+
+## Meeting 4
+| Meeting Date | 30/01/2018|
+|------------------|-----------------------|
+| Meeting Duration | 15:35 - 16:17 |
+| Meeting Room | H916-27 |
+| Attendance | All + TA |
+| Note-Taker | L |
+
+390:
+* Everyone needs to do a dummy unit test, not just dummy text
+* Make a higher-level diagram. Make it easy to explain
+* Burndown chart; base on hours? Cut it down into smaller pieces. The 20 story point one should be split into smaller sections so that the burndown chart would not have a sudden spike.
+* Trending feature seems alright thus far, but it might need to be expanded on
+* Other proposed feature is also approved of

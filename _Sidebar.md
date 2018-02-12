@@ -4,7 +4,7 @@
   * [February](https://github.com/FrankSauve/390AntennaPod/wiki/February-Meetings)
 * [Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Documentation)
   * [Sprint 1 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-1---Documentation)
-  * [Sprint 2 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-2---Documentation)
+  * [Sprint 2 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-2-Documentation)
 * [Itunes API Reference](https://github.com/FrankSauve/390AntennaPod/wiki/Itunes-API-Reference)
 * [How to use Github](https://github.com/FrankSauve/390AntennaPod/wiki/How-to-use-Github-for-SOEN390-project)
 * [Grading](https://github.com/FrankSauve/390AntennaPod/wiki/Grading)

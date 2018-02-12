@@ -2,7 +2,7 @@
 * [Meetings](https://github.com/FrankSauve/390AntennaPod/wiki/Meetings)
   * [January](https://github.com/FrankSauve/390AntennaPod/wiki/January-Meetings)
   * [February](https://github.com/FrankSauve/390AntennaPod/wiki/February-Meetings)
-* [Documentation] (https://github.com/FrankSauve/390AntennaPod/wiki/Documentation)
+* [Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Documentation)
   * [Sprint 1 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-1---Documentation)
   * [Sprint 2 Documentation](https://github.com/FrankSauve/390AntennaPod/wiki/Sprint-2---Documentation)
 * [Itunes API Reference](https://github.com/FrankSauve/390AntennaPod/wiki/Itunes-API-Reference)

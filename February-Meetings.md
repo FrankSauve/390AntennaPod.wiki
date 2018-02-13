@@ -24,7 +24,7 @@
 | Meeting Duration | 15:23 - 16:27 |
 | Meeting Room | H916-29 |
 | Attendance | All - K + TA |
-| Note-Taker | @LeCleric @Raph1105 |
+| Note-Taker | L + R |
 
 * Write unit tests for all the reused methods
   * Exception if there’s an internet connection

@@ -1,1 +1,1 @@
-[Download the PDF version](https://github.com/FrankSauve/390AntennaPod/files/1671518/Planning.Poker.-.Sprint.1.pdf)
+[Download the PDF version](https://github.com/FrankSauve/390AntennaPod/files/1729694/Planning.Poker.and.Burndown.Chart.R1-4.pdf)
